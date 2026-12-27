@@ -42,6 +42,7 @@ Full details, commands, and edge cases: [references/FULL.md](references/FULL.md)
 - Validate endpoint identity with `--check-endpoint` when port is not fresh.
 - Only close tabs that got a summary entry. Keep never-close and blocklist tabs open.
 - Keep the desktop file append-only.
+- Delete scratch captures (`$SCRATCH/cdp*.json`, Firefox `*.copy.jsonlz4`, dev logs) at end of every run — they can contain tokens/session data.
 - Local scripts are the default because they use fewer tokens.
 - Browser-specific paths and close flow: `references/chromium.md`, `references/firefox.md`, `references/dev-mode.md`.
 - Safety details: `references/FULL.md` section 8.
