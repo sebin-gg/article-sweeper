@@ -5,6 +5,15 @@ semver and match `metadata.version` in SKILL.md frontmatter.
 
 ## [Unreleased]
 
+## [1.21.0] - 2026-12-27
+
+Changed:
+
+- Token diet: SKILL.md slimmed from ~700 lines of inline prose to a 47-line
+  flow + rules summary; full operational detail moved to
+  `references/FULL.md` (new). No behavior change — same scripts, same
+  guarantees, smaller prompt footprint when the skill is invoked.
+
 ## [1.20.0] - 2026-10-18
 
 Added:
